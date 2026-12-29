@@ -1,0 +1,86 @@
+/* Main page styling */
+.departments-page {
+  width: 100%;
+}
+
+/* Departments page banner */
+.departments-banner {
+  background: #142b4a;
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.departments-banner h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.departments-banner p {
+  font-size: 17px;
+}
+
+/* Department cards section */
+.departments-container {
+  padding: 50px 8%;
+}
+
+.departments-container h2 {
+  text-align: center;
+  margin-bottom: 35px;
+  color: #142b4a;
+}
+
+/* Responsive grid layout */
+.department-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Individual department card */
+.department-card {
+  padding: 25px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.department-card:hover {
+  transform: translateY(-5px);
+}
+
+.department-card h3 {
+  color: #142b4a;
+  margin-bottom: 15px;
+}
+
+.department-card p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.department-card button {
+  background: #142b4a;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Tablet and mobile responsive design */
+@media (max-width: 900px) {
+  .department-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .department-grid {
+    grid-template-columns: 1fr;
+  }
+}

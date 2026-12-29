@@ -1,0 +1,70 @@
+/* Main footer background and spacing */
+.footer {
+  background-color: #142b4a;
+  color: white;
+  padding: 50px 8% 0;
+}
+
+/* Arrange footer columns horizontally */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 35px;
+  padding-bottom: 35px;
+}
+
+/* Individual footer column */
+.footer-column {
+  flex: 1;
+  min-width: 180px;
+}
+
+/* Footer headings */
+.footer-column h3 {
+  font-size: 19px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+/* Footer paragraph styling */
+.footer-column p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #d0d8e2;
+  margin-bottom: 8px;
+}
+
+/* Footer links */
+.footer-column a {
+  display: block;
+  text-decoration: none;
+  color: #d0d8e2;
+  font-size: 14px;
+  margin-bottom: 12px;
+  transition: color 0.3s ease;
+}
+
+/* Link hover effect */
+.footer-column a:hover {
+  color: white;
+}
+
+/* Copyright section */
+.footer-bottom {
+  border-top: 1px solid #40536b;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.footer-bottom p {
+  color: #d0d8e2;
+  font-size: 13px;
+}
+
+/* Responsive layout for mobile devices */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+  }
+}

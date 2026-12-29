@@ -1,0 +1,111 @@
+/* Main placements page */
+.placements-page {
+  width: 100%;
+}
+
+/* Page banner */
+.placements-banner {
+  background: #142b4a;
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.placements-banner h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+/* Introduction section */
+.placements-intro {
+  text-align: center;
+  padding: 45px 10%;
+}
+
+.placements-intro h2 {
+  color: #142b4a;
+  margin-bottom: 15px;
+}
+
+.placements-intro p {
+  color: #555;
+  line-height: 1.7;
+}
+
+/* Statistics cards */
+.placement-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 35px 8%;
+  background: #f4f6f9;
+}
+
+.stat-card {
+  background: white;
+  padding: 30px 15px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.stat-card h2 {
+  color: #e67e22;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.stat-card p {
+  color: #555;
+}
+
+/* Recruiters section */
+.recruiters {
+  padding: 50px 8%;
+  text-align: center;
+}
+
+.recruiters h2 {
+  color: #142b4a;
+  margin-bottom: 30px;
+}
+
+.company-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.company-card {
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #142b4a;
+  transition: 0.3s;
+}
+
+.company-card:hover {
+  background: #142b4a;
+  color: white;
+  transform: translateY(-4px);
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .placement-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .company-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .placement-stats,
+  .company-grid {
+    grid-template-columns: 1fr;
+  }
+}

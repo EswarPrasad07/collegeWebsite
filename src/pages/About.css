@@ -1,0 +1,138 @@
+/* Main About page */
+.about-page {
+  width: 100%;
+}
+
+/* Top banner */
+.about-banner {
+  background: #142b4a;
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.about-banner h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.about-banner p {
+  font-size: 17px;
+}
+
+/* Introduction section */
+.about-intro {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 8%;
+}
+
+.about-image {
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.about-content {
+  flex: 1;
+}
+
+.about-content h2 {
+  color: #142b4a;
+  font-size: 28px;
+  margin-bottom: 18px;
+}
+
+.about-content p {
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+/* Vision and mission cards */
+.vision-mission {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  padding: 40px 8%;
+  background: #f4f6f9;
+}
+
+.about-info-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.about-info-card h2 {
+  color: #142b4a;
+  margin-bottom: 15px;
+}
+
+.about-info-card p {
+  color: #555;
+  line-height: 1.7;
+}
+
+/* Core values section */
+.core-values {
+  padding: 55px 8%;
+  text-align: center;
+}
+
+.core-values h2 {
+  color: #142b4a;
+  margin-bottom: 30px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.value-card {
+  padding: 25px 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.value-card h3 {
+  color: #142b4a;
+  margin-bottom: 12px;
+}
+
+.value-card p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Responsive design for tablets and mobiles */
+@media (max-width: 900px) {
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .about-intro {
+    flex-direction: column;
+    padding: 35px 6%;
+  }
+
+  .vision-mission {
+    grid-template-columns: 1fr;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+}

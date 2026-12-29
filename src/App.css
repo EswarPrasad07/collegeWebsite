@@ -1,0 +1,10 @@
+/* Main application container */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Keep page content at full width */
+main {
+  width: 100%;
+}
